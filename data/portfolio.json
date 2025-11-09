@@ -1,0 +1,16 @@
+{
+  "projects": [
+    {
+      "title": "AI Portfolio Website",
+      "description": "An AI-powered portfolio that uses NLP and embeddings to personalize user experience."
+    },
+    {
+      "title": "Chatbot Assistant",
+      "description": "A conversational assistant built using Next.js, OpenAI, and Qdrant."
+    },
+    {
+      "title": "Data Visualizer",
+      "description": "An interactive dashboard for analyzing and visualizing data using React and Tailwind."
+    }
+  ]
+}
